@@ -42,6 +42,8 @@ content:
           - {name: name_en, label: Name English, type: string}
           - {name: desc_ar, label: الوصف عربي, type: text}
           - {name: desc_en, label: Description English, type: text}
+          - {name: story_ar, label: السرد عربي, type: text}
+          - {name: story_en, label: Story English, type: text}
       - name: jobs
         label: الوظائف
         type: object
@@ -52,3 +54,14 @@ content:
           - {name: desc_ar, label: الوصف عربي, type: text}
           - {name: desc_en, label: Description English, type: text}
           - {name: open, label: مفتوحة للتقديم, type: boolean, default: true}
+      - name: theme
+        label: الألوان
+        type: object
+        fields:
+          - {name: ink, label: اللون الغامق (الهيدر والتوظيف), type: string}
+          - {name: bronze, label: لون الأزرار والإبراز, type: string}
+          - {name: bone, label: لون خلفية الصفحة, type: string}
+          - {name: trade, label: لون قسم التجارة, type: string}
+          - {name: salha, label: لون قسم صالحة, type: string}
+          - {name: jalal, label: لون مصنع جلال, type: string}
+          - {name: steel, label: لون كابيتال ستيل, type: string}
