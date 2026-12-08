@@ -2,32 +2,80 @@
   "hero": {
     "title_ar": "أبناء الحاج الضو حميدان حسين المحدودة",
     "title_en": "Alhaj Aldow Humaidan Hussein Sons Co. Ltd",
-    "sub_ar": "شركة سودانية في الخرطوم، تجمع أربعة أقسام: التجارة العامة، السفر والسياحة، الألمنيوم، والحديد.",
-    "sub_en": "A Sudanese company in Khartoum with four divisions: general trading, travel and tourism, aluminium and steel."
+    "sub_ar": "مجموعة أعمال سودانية متعددة الأنشطة، تعمل في مجالات التجارة العامة والاستثمار الزراعي والتصنيع الصناعي والتجارة الدولية. نسعى إلى بناء علاقات تجارية مستدامة وتحقيق قيمة طويلة الأمد من خلال الجودة والنزاهة والابتكار",
+    "sub_en": "A diversified Sudanese business group committed to excellence in general trading, agricultural investment, industrial manufacturing, and international trade. We build sustainable business relationships and create long-term value through quality, integrity, and innovation."
   },
   "about": {
-    "text_ar": "تأسست الشركة في الخرطوم في ديسمبر 2016. اضغط على أي قسم لترى معلوماته وصوره وطريقة التواصل معه.",
-    "text_en": "The company was founded in Khartoum in December 2016. Select any division to see its details, photos and how to contact it."
+    "text_ar": "تُعد مجموعة أبناء الحاج الضو حميدان حسين مجموعة أعمال سودانية تأسست عام 2017، وانطلقت برؤية طموحة تقوم على النمو والموثوقية والتنمية المستدامة.\n\nتعمل المجموعة في عدة قطاعات تجارية واستثمارية تشمل التجارة العامة، والمنتجات الزراعية وصادرات المحاصيل، والتصنيع الصناعي، وأنشطة الاستيراد والتصدير.\n\nومن خلال تنوع أنشطتنا، نسعى إلى الربط بين الأسواق، ودعم الصناعات المحلية، وتعزيز سلاسل القيمة الزراعية، وخلق فرص تجارية واستثمارية واعدة.\n\nنعتمد في أعمالنا على النزاهة والاحترافية والجودة وبناء الشراكات طويلة الأمد.",
+    "text_en": "ALHAJ ALDOW GROUP is a Sudanese business group established in 2017, built on a vision of growth, reliability, and sustainable development\\.\n\nThe group operates across several business sectors, including general trading, agricultural products and exports, industrial manufacturing, and import and export activities\\.\n\nThrough our diverse operations, we aim to connect markets, support local industries, strengthen agricultural value chains, and create valuable business opportunities\\.\n\nOur approach is based on integrity, professionalism, quality, and long\\-term partnerships\\."
   },
   "careers": {
     "text_ar": "اطّلع على الوظائف المتاحة وقدّم عليها مباشرة.",
     "text_en": "See the open positions and apply directly."
   },
   "contact": {
-    "phones": ["+249 905 994 486", "+966 55 927 9086"],
+    "phones": [
+      "+249 905 994 486",
+      "+966 55 927 9086"
+    ],
     "email": "alhajaldow@gmail.com",
     "address_ar": "المبنى التجاري رقم 2، جامعة أفريقيا، الخرطوم",
     "address_en": "Commercial Building No. 2, Africa University, Khartoum"
   },
   "divisions": [
-    {"id": "trade", "name_ar": "التجارة العامة", "name_en": "General Trading",
-     "desc_ar": "تصدير المنتجات الزراعية واستيراد السلع.", "desc_en": "Export of agricultural products and import of goods."},
-    {"id": "salha", "name_ar": "وكالة صالحة للسفر والسياحة", "name_en": "Salha Travel Agency",
-     "desc_ar": "حجوزات الطيران والفنادق، خدمات التأشيرات، رحلات الحج والعمرة، الحجوزات البحرية، ومركبات VIP.", "desc_en": "Flight and hotel bookings, visa services, Hajj and Umrah trips, cruises and VIP vehicles."},
-    {"id": "jalal", "name_ar": "مصنع جلال لتصنيع منتجات الألمنيوم", "name_en": "Jalal Factory for Aluminium Products",
-     "desc_ar": "تصنيع منتجات الألمنيوم.", "desc_en": "Manufacturing of aluminium products."},
-    {"id": "steel", "name_ar": "مصنع كابيتال ستيل", "name_en": "Capital Steel Factory",
-     "desc_ar": "تصنيع منتجات الحديد والصلب.", "desc_en": "Manufacturing of steel and iron products."}
+    {
+      "id": "trade",
+      "name_ar": "التجارة العامة",
+      "name_en": "General Trading",
+      "desc_ar": "نشاط تجاري متنوع يشمل مختلف المجالات الزراعية والتجارة المحلية والدولية، والاستيراد والتصدير لمجموعة واسعة من المنتجات والسلع\\.",
+      "desc_en": "A diversified trading business covering agricultural activities, local and international trade, import, and export of a wide range of products and commodities.",
+      "story_ar": "يضم قطاع التجارة العامة مجموعة واسعة من الأنشطة التجارية والزراعية، حيث نعمل في مختلف المجالات الزراعية والمنتجات والمحاصيل الزراعية وتجارة السلع والاستيراد والتصدير\\.\n\nنسعى من خلال هذا القطاع إلى الربط بين الأسواق المحلية والعالمية، وتسهيل حركة المنتجات والسلع، وخلق فرص تجارية مستدامة\\. كما نهدف إلى دعم التنمية الزراعية وتعزيز العلاقات التجارية في مختلف القطاعات\\.",
+      "story_en": "Our General Trading division operates across a broad range of commercial and agricultural activities\\. We are involved in various fields of agriculture, agricultural products, commodity trading, import, and export\\.\n\nOur business aims to connect local and international markets, facilitate the movement of goods, and create sustainable commercial opportunities\\. Through our diversified activities, we seek to support agricultural development and strengthen trade relationships across different sectors\\."
+    },
+    {
+      "id": "salha",
+      "name_ar": "وكالة صالحة للسفر والسياحة",
+      "name_en": "Salha Travel Agency",
+      "desc_ar": "تقديم خدمات متكاملة في مجال السفر والسياحة، تشمل حجوزات الطيران والبرامج السياحية وخدمات العمرة وجميع الخدمات المتعلقة بالسفر",
+      "desc_en": "Providing comprehensive travel and tourism services, including flight reservations, tourism arrangements, Umrah services, and travel-related solutions.",
+      "story_ar": "تقديم خدمات متكاملة في مجال السفر والسياحة، تشمل حجوزات الطيران والبرامج السياحية وخدمات العمرة وجميع الخدمات المتعلقة بالسفر",
+      "story_en": "Salha Travel & Tourism Agency is dedicated to providing comprehensive travel and tourism solutions designed to meet the needs of individuals, families, and organizations.\n\nOur services cover travel arrangements, flight reservations, tourism programs, Umrah-related services, and other travel solutions.\n\nWe aim to make every journey more convenient and organized through professional service, reliable arrangements, and a commitment to customer satisfaction."
+    },
+    {
+      "id": "jalal",
+      "name_ar": "مصنع جلال لتصنيع منتجات الألمنيوم",
+      "name_en": "Jalal Factory for Aluminium Products",
+      "desc_ar": "متخصص في تصنيع وتشكيل الألمنيوم وتوفير المنتجات والحلول الألمنيومية لمختلف الاستخدامات الصناعية والتجارية والإنشائية.",
+      "desc_en": "Specializing in aluminum manufacturing and fabrication, providing aluminum products and solutions for various industrial, commercial, and construction applications.",
+      "story_ar": "يمثل مصنع جلال للألمنيوم أحد الأنشطة الصناعية التابعة للمجموعة، والمتخصص في مجال تصنيع وتشكيل منتجات الألمنيوم.\n\nيركز المصنع على إنتاج المنتجات الألمنيومية وتقديم الحلول التصنيعية التي تلبي متطلبات واحتياجات الأسواق المختلفة.\n\nومن خلال الالتزام بالجودة والدقة والتطوير المستمر، نسعى إلى المساهمة في نمو القطاع الصناعي وتوفير حلول ألمنيومية موثوقة",
+      "story_en": "Jalal Aluminum Factory represents the group’s industrial activities in aluminum manufacturing and fabrication.\n\nThe factory focuses on producing aluminum products and providing practical manufacturing solutions to meet different market requirements.\n\nThrough our commitment to quality, precision, and continuous development, we aim to contribute to local industrial growth and provide reliable aluminum solutions."
+    },
+    {
+      "id": "steel",
+      "name_ar": "مصنع كابيتال ستيل",
+      "name_en": "Capital Steel Factory",
+      "desc_ar": "متخصص في تصنيع الحديد وتشكيل المعادن وتوفير المنتجات والحلول الحديدية لمختلف الاستخدامات الإنشائية والصناعية والتجارية",
+      "desc_en": "Specializing in steel manufacturing and metal fabrication, delivering industrial steel products and solutions for construction and commercial applications.",
+      "story_ar": "ُعد مصنع كابيتال للحديد أحد الأنشطة الصناعية التابعة للمجموعة، والمتخصص في تصنيع الحديد وأعمال تشكيل المعادن.\n\nيهدف المصنع إلى توفير المنتجات الحديدية والحلول التصنيعية التي تخدم قطاعات الإنشاءات والصناعة والتجارة.\n\nومن خلال التركيز على الجودة وكفاءة الإنتاج والموثوقية، نسعى إلى دعم التنمية الصناعية والمساهمة في نمو قطاع التصنيع المحلي",
+      "story_en": "Capital Steel Factory is part of the group’s industrial portfolio, focusing on steel manufacturing and metal fabrication.\n\nThe factory aims to provide steel products and manufacturing solutions that serve construction, industrial, and commercial sectors.\n\nWith a focus on quality, production efficiency, and reliability, we seek to support industrial development and contribute to the growth of the local manufacturing sector."
+    }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "title_ar": "مهندس تخطيط ",
+      "title_en": "Planning Engineer ",
+      "desc_ar": "يتولى مهندس التخطيط مسؤولية إعداد وتطوير ومتابعة وتحديث الجداول الزمنية للمشروعات، والتأكد من تنفيذ الأنشطة وفقاً للخطط الزمنية المعتمدة ومتطلبات المشروع.\n\nوتشمل طبيعة العمل التنسيق مع مديري المشاريع ومهندسي المواقع والفرق الفنية والمقاولين لمتابعة نسب الإنجاز، وتحديد التأخيرات المحتملة، وتحليل الأداء، واقتراح الإجراءات التصحيحية اللازمة.\n\nالمسؤوليات الرئيسية:\n\n* إعداد وتطوير الجداول الزمنية للمشروعات باستخدام Primavera P6.\n* متابعة تقدم الأعمال بصورة يومية وأسبوعية وشهرية.\n* إعداد تقارير الإنجاز وتحديثات الأداء.\n* مقارنة الإنجاز الفعلي بالمخطط.\n* تحديد التأخيرات والمخاطر المحتملة.\n* التنسيق مع فرق الموقع والمكاتب الفنية.\n* إعداد الخطط قصيرة المدى (Look-Ahead Schedules).\n* إعداد خطط تدارك التأخير (Recovery Plans).\n* دعم إدارة المشروع في تحقيق المراحل والأهداف الزمنية المحددة.\n\nالمتطلبات:\n\n* بكالوريوس في الهندسة المدنية أو تخصص ذي صلة.\n* إجادة جيدة لبرنامج Primavera P6 وMicrosoft Excel.\n* فهم أنشطة الإنشاءات وإعداد الجداول الزمنية.\n* القدرة على إعداد تقارير الإنجاز وتحليل بيانات المشروع.\n* مهارات التواصل والتنسيق والعمل ضمن الفريق.\n* الخبرة السابقة في المشاريع تعتبر ميزة إضافية",
+      "desc_en": "The Planning Engineer is responsible for developing, monitoring, and updating project schedules to ensure that all activities are executed according to approved timelines and project requirements.\n\nThe role involves coordinating with project managers, site engineers, technical teams, and contractors to track project progress, identify potential delays, analyze performance, and recommend corrective actions.\n\nKey Responsibilities | المسؤوليات الرئيسية\n\n* Develop and maintain project schedules using Primavera P6.\n* Monitor daily, weekly, and monthly project progress.\n* Prepare progress reports and performance updates.\n* Track planned versus actual project progress.\n* Identify schedule delays and potential project risks.\n* Coordinate with site and technical teams.\n* Prepare look-ahead schedules and recovery plans.\n* Support project management in achieving project milestones.\n\nRequirements | المتطلبات\n\n* Bachelor’s degree in Civil Engineering or a related field.\n* Good knowledge of Primavera P6 and Microsoft Excel.\n* Understanding of construction activities and project scheduling.\n* Ability to prepare progress reports and analyze project data.\n* Good communication and coordination skills.\n* Previous project experience is an advantage.",
+      "open": true
+    }
+  ],
+  "theme": {
+    "ink": "247447#",
+    "bronze": "C49A47#",
+    "bone": "B56B42#",
+    "trade": "247447#",
+    "salha": "174B78#",
+    "jalal": "687681#",
+    "steel": "102C46#"
+  }
 }
