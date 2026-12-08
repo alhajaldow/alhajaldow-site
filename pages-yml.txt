@@ -1,0 +1,54 @@
+content:
+  - name: site
+    label: محتوى الموقع
+    type: file
+    path: content.json
+    fields:
+      - name: hero
+        label: الواجهة الرئيسية
+        type: object
+        fields:
+          - {name: title_ar, label: العنوان عربي, type: string}
+          - {name: title_en, label: Title English, type: string}
+          - {name: sub_ar, label: الوصف عربي, type: text}
+          - {name: sub_en, label: Description English, type: text}
+      - name: about
+        label: عن الشركة
+        type: object
+        fields:
+          - {name: text_ar, label: النص عربي, type: text}
+          - {name: text_en, label: Text English, type: text}
+      - name: careers
+        label: نص قسم التوظيف
+        type: object
+        fields:
+          - {name: text_ar, label: النص عربي, type: text}
+          - {name: text_en, label: Text English, type: text}
+      - name: contact
+        label: التواصل
+        type: object
+        fields:
+          - {name: phones, label: أرقام الهاتف, type: string, list: true}
+          - {name: email, label: الإيميل, type: string}
+          - {name: address_ar, label: العنوان عربي, type: string}
+          - {name: address_en, label: Address English, type: string}
+      - name: divisions
+        label: الأقسام
+        type: object
+        list: true
+        fields:
+          - {name: id, label: المعرّف (لا تغيّره), type: string, readonly: true}
+          - {name: name_ar, label: الاسم عربي, type: string}
+          - {name: name_en, label: Name English, type: string}
+          - {name: desc_ar, label: الوصف عربي, type: text}
+          - {name: desc_en, label: Description English, type: text}
+      - name: jobs
+        label: الوظائف
+        type: object
+        list: true
+        fields:
+          - {name: title_ar, label: المسمى عربي, type: string}
+          - {name: title_en, label: Job title English, type: string}
+          - {name: desc_ar, label: الوصف عربي, type: text}
+          - {name: desc_en, label: Description English, type: text}
+          - {name: open, label: مفتوحة للتقديم, type: boolean, default: true}

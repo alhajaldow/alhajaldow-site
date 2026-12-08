@@ -1,0 +1,33 @@
+{
+  "hero": {
+    "title_ar": "أبناء الحاج الضو حميدان حسين المحدودة",
+    "title_en": "Alhaj Aldow Humaidan Hussein Sons Co. Ltd",
+    "sub_ar": "شركة سودانية في الخرطوم، تجمع أربعة أقسام: التجارة العامة، السفر والسياحة، الألمنيوم، والحديد.",
+    "sub_en": "A Sudanese company in Khartoum with four divisions: general trading, travel and tourism, aluminium and steel."
+  },
+  "about": {
+    "text_ar": "تأسست الشركة في الخرطوم في ديسمبر 2016. اضغط على أي قسم لترى معلوماته وصوره وطريقة التواصل معه.",
+    "text_en": "The company was founded in Khartoum in December 2016. Select any division to see its details, photos and how to contact it."
+  },
+  "careers": {
+    "text_ar": "اطّلع على الوظائف المتاحة وقدّم عليها مباشرة.",
+    "text_en": "See the open positions and apply directly."
+  },
+  "contact": {
+    "phones": ["+249 905 994 486", "+966 55 927 9086"],
+    "email": "alhajaldow@gmail.com",
+    "address_ar": "المبنى التجاري رقم 2، جامعة أفريقيا، الخرطوم",
+    "address_en": "Commercial Building No. 2, Africa University, Khartoum"
+  },
+  "divisions": [
+    {"id": "trade", "name_ar": "التجارة العامة", "name_en": "General Trading",
+     "desc_ar": "تصدير المنتجات الزراعية واستيراد السلع.", "desc_en": "Export of agricultural products and import of goods."},
+    {"id": "salha", "name_ar": "وكالة صالحة للسفر والسياحة", "name_en": "Salha Travel Agency",
+     "desc_ar": "حجوزات الطيران والفنادق، خدمات التأشيرات، رحلات الحج والعمرة، الحجوزات البحرية، ومركبات VIP.", "desc_en": "Flight and hotel bookings, visa services, Hajj and Umrah trips, cruises and VIP vehicles."},
+    {"id": "jalal", "name_ar": "مصنع جلال لتصنيع منتجات الألمنيوم", "name_en": "Jalal Factory for Aluminium Products",
+     "desc_ar": "تصنيع منتجات الألمنيوم.", "desc_en": "Manufacturing of aluminium products."},
+    {"id": "steel", "name_ar": "مصنع كابيتال ستيل", "name_en": "Capital Steel Factory",
+     "desc_ar": "تصنيع منتجات الحديد والصلب.", "desc_en": "Manufacturing of steel and iron products."}
+  ],
+  "jobs": []
+}
